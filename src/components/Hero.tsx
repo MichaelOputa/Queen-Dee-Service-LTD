@@ -113,7 +113,7 @@ export default function Hero() {
               href="#contact"
               className="inline-flex items-center justify-center bg-blue-600/20 backdrop-blur-sm border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-600/30 transition-all"
             >
-              Get a Free Quote
+              Contact Us
             </a>
           </div>
 

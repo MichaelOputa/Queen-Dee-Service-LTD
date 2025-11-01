@@ -88,12 +88,6 @@ export default function WhyChooseUs() {
               Join hundreds of satisfied clients who trust us with their spaces.
               Get your free quote today and see the Queen Dee difference!
             </p>
-            <a
-              href="#contact"
-              className="inline-flex items-center justify-center bg-white text-blue-900 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl hover:shadow-2xl transform hover:scale-105"
-            >
-              Get Your Free Quote
-            </a>
           </div>
         </div>
       </div>
